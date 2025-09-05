@@ -1,4 +1,6 @@
-De definitie van een release:
+Beschrijving van het proces van **Wijzigingsverzoeken (RFC)** en **Bevindingen (B)** voor de **iStandaard iWlz**.
+
+# De definitie van een release:
 
 > [!NOTE]
 > **Een RELEASE is: 'Een nieuwe versie van een informatiestandaard die wordt uitgebracht en geïmplementeerd in het betreffende domein<sup>1</sup>.**
