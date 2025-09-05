@@ -1,0 +1,62 @@
+# Proces over de inhoud: RFC Inhoud
+
+Dit proces volgt de stadia van de inhoud van het wijzigingsverzoek. Van Backlog tot uiteindelijk implementatie in de volgende release of afwijzing.
+
+```mermaid
+---
+config:
+  theme: neutral
+  look: classic
+  layout: dagre
+---
+stateDiagram
+  direction LR
+    [*] --> Backlog
+  Backlog --> Kandidaat
+  state ProcesStatus {
+    direction TB
+    state candidate <<choice>>
+    Kandidaat --> candidate
+    candidate --> Uitwerken
+    Uitwerken --> Bespreken
+    state readiness <<choice>>
+    Bespreken --> readiness
+    readiness --> Uitwerken
+    readiness --> Gereed
+    readiness --> Vervallen
+    candidate
+    Kandidaat
+    Uitwerken
+    Bespreken
+    readiness
+    Gereed
+  }
+  readiness --> Backlog
+  candidate --> Backlog
+  Gereed --> Verwerkt
+  Verwerkt --> Geimplementeerd
+  Geimplementeerd --> [*]
+  Vervallen --> [*]
+  ProcesStatus: RFC Bespreking in overlegvormen
+  style Kandidaat fill:#E1BEE7
+  style Uitwerken fill:#FFD600
+  style Bespreken fill:#BBDEFB,color:none
+  style Gereed fill:#00C853
+  style Vervallen fill:#D50000,color:#FFFFFF
+  style Verwerkt fill:#AA00FF,color:#FFFFFF
+  style Geimplementeerd fill:#2962FF,color:#FFFFFF
+```
+
+Op de **Backlog** komen de nieuw binnengekomen bevindingen en wijzigingsverzoeken en de kandidaat wijzigingsverzoeken die na ingebracht in één van de drie overlegvormen als ‘nog niet in aanmerking voor opname in de eerstvolgende release’ zijn beoordeeld. Hierdoor komen ze weer terug op de Backlog.
+
+Telkens wanneer er een release is geweest worden backlog items weer **Kandidaat** gesteld voor opname in de volgende release. Een Kandidaat wijzigingsverzoek kan of weer teruggeplaatst worden naar de Backlog indien niet relevant of opgenomen worden voor verdere uitwerking. 
+
+Status **Uitwerken** geeft aan dat het wijzigingsverzoek onderhevig is aan wijzigingen door de het onderhanden is voor verdere analyse en uitwerking. Het wijzigingsverzoek is wel inzichtelijk, maar review heeft in die status weinig zin doordat de inhoud kan wijzigen. 
+
+Wanneer het wijzigingsverzoek de status **Bespreken** heeft, staat het ter bespreking op de agenda van het eerstvolgende overleg moment van de overlegvorm waar het wijzigingsverzoek onder valt (zie hiervoor paragraaf 3.3).  De inhoud is dan ‘bevroren’ omdat er of aanvullende vragen zijn of omdat de inhoud volledig is en ter toetsing is. Moeten er nog aanpassingen plaatsvinden in de oplossing dan gaat het wijzigingsverzoek weer terug naar **Uitwerken**. 
+
+Is de inhoud van het wijzigingsverzoek volledig en wordt er een oplossingsrichting gekozen en de release (**Milestone**: zie paragraaf 4.3) is vastgesteld dan krijgt het wijzigingsverzoek verzoek de status **Gereed**. 
+
+Het kan ook zijn dat er geen relevantie meer is voor het wijzigingsverzoek. Dan krijgt het wijzigingsverzoek de status Vervallen.
+
+Afhankelijk van welke release (zie milestones) het wijzigingsverzoek met status Gereed valt, krijgt het wijzigingsverzoek de status **Verwerkt** wanneer de inhoud is verwerkt in de producten van het informatiemodel en vervolgens de status **Geïmplementeerd** wanneer de release uiteindelijk in gebruik is genomen. 
