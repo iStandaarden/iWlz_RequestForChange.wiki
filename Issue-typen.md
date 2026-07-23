@@ -1,4 +1,4 @@
-# Wijzigingsverzoek of bevinding
+De volgende issue typen worden onderkend
 
 ## Bevinding
 Een **Bevinding** is een vaststelling op een situatie in de publicatie van het Informatiemodel (in ontwikkeling of lopend) of op de lopende implementatie daarvan die niet juist is en direct correctie behoeft om misverstanden te voorkomen. 
