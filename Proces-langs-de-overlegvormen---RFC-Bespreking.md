@@ -1,4 +1,4 @@
-# Proces langs de overlegvormen: RFC Bespreking
+
 Het RFC Bespreking proces geeft aan hoe een wijzigingsverzoek langs de drie overlegvormen, Referentiegroep, Werkgroep en Technisch Afstemmingsoverleg, gaat voor toetsing, uitwerking, bespreking en advies om uiteindelijk doorgevoerd te worden in een release of te laten vervallen.
 
 ```mermaid
