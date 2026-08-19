@@ -1,6 +1,6 @@
 Deze wiki beschrijft het proces van de **Wijzigingsverzoeken (RFC)**, **Bevindingen (B)** en **Request for Comments** voor de **iStandaard iWlz** en het beheer daarvan in GitHub.
 
-Voor het estafettemodel en netwerkmodel
+De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*.
 
 # De definitie van een release:
 
@@ -14,6 +14,13 @@ In dit hoofdstuk de beschrijving van dat proces.
 *N.B. Binnen het netwerkmodel iWlz is een release gesplitst per register. Doordat een register los geïmplementeerd en gewijzigd kan worden.* 
 
 <sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces
+
+# Inhoudsopgave
+
+01. Issue typen
+02. Issue behandeling en overlegvormen (Releaseproces) 
+03. GitHub
+04. Projectoverzicht
 
 # Proces 
 
