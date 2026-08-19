@@ -25,8 +25,3 @@ In dit hoofdstuk de beschrijving van dat proces.
 6. Verwerken (publiceren) in (nieuwe) Release -> issue gesloten
 7. Implementeren
 
-# Begrippen Github in relatie tot Releasebeleid
-- Milestone markeert de Release van een informatiemodel. 
-- Issue is algemene verzamelnaam voor een Wijzigingsverzoek, Request for Comment, Bevinding of Taak.
-- Label
-- Status
