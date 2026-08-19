@@ -2,12 +2,6 @@ De volgende issue typen worden onderkend
 
 ## Bevinding
 
-```mermaid
-stateDiagram
-  Bevinding
-  style Bevinding fill:#D50000,color:#FFFFFF
-```
-
 Een **Bevinding** is een vaststelling op een situatie in de publicatie van het Informatiemodel (in ontwikkeling of lopend) of op de lopende implementatie daarvan die niet juist is en direct correctie behoeft om misverstanden te voorkomen. 
 
 Bevindingen zijn te herkennen doordat ze worden voorafgegaan met een ‘B’ gevolgd door een uniek nummer en een korte omschrijving; _B#: <korte omschrijving>_. Daarnaast zijn ze van het **type Bevinding** en gemarkeerd met het **label Bevinding**. Het nummer is direct afgeleid van het issue-nummer.
@@ -18,11 +12,8 @@ Deze correctie kan inhouden een beschrijving van de juiste situatie of aanvullen
  
 Een Bevinding krijgt de ‘**Milestone**’ van de Release waarop de bevinding van toepassing is. 
 
+
 ## Wijzigingsverzoek
-```mermaid
-stateDiagram
-  Wijzigingsverzoek
-```
 
 Een **Wijzigingsverzoek** (ook wel Request for Change of kortweg RFC) is een gedocumenteerd voorstel voor een wijziging in de iWlz dat beoordeeld, goedgekeurd, gepland en geïmplementeerd moet worden volgens een gestructureerd proces.
 
@@ -32,12 +23,9 @@ Wijzigingsverzoeken zijn te herkennen aan ‘RFC’ in de titel gevolgd door een
 
 Een wijzigingsverzoek krijgt de ‘**Milestone**’ van de release waarin deze geïmplementeerd zal worden. 
 
+
 ## Request for Comment
-```mermaid
-stateDiagram
-  RFC: Request for Comment (RFC)
-  style Bevinding fill:#FFFF00,color:#000000
-```
+
 Er zijn ook _Request for Comments_ (ook met RFC afgekort). _Request for Comments_ staan in een andere repository en zijn bedoeld voor het bespreken en introduceren van nieuwe infrastructurele ontwikkelingen of toepassingen in het iWlz Netwerkmodel.
  
 Het proces van _Request for Comments_ verloopt anders en maakt verder geen onderdeel uit van deze handleiding. 
