@@ -2,6 +2,13 @@ Deze wiki beschrijft het proces van de **Wijzigingsverzoeken (RFC)**, **Bevindin
 
 De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*.
 
+# Doel 
+De inzet van GitHub in issue beheer heeft als doel transparantie te verschaffen in de input van het Releaseproces iStandaarden<sup>1</sup>. 
+
+Het **Releaseproces iStandaarden** bestaat uit de volgende stappen: 
+
+![visuele weergaven van het releaseproces istandaarden in een flow](Releaseproces-iStandaarden.png)
+
 # De definitie van een release:
 
 > [!NOTE]
