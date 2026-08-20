@@ -38,6 +38,6 @@ Deze wiki behandeld de volgende onderwerpen.
 04. Projectoverzicht
 
 ##
-*<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces.* 
+*<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces*  
 *<sup>2</sup> Voor meer informatie over de issue-typen zie: @@*
 
