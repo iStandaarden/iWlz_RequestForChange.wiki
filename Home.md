@@ -1,36 +1,36 @@
-Deze wiki beschrijft het proces van de **Wijzigingsverzoeken (RFC)**, **Bevindingen (B)** en **Request for Comments** voor de **iStandaard iWlz** en het beheer daarvan in GitHub.
+Deze wiki beschrijft het proces van de **Wijzigingsverzoeken (RFC)**, **Bevindingen (B)** en **Request for Comments** (kortweg *issues*) voor de **iStandaard iWlz** en het beheer daarvan in GitHub.
 
 De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*.
 
-# Doel 
-De inzet van GitHub in issue beheer heeft als doel transparantie te verschaffen in de input van het Releaseproces iStandaarden<sup>1</sup>. 
+## Doel inzet GitHub 
 
-Het **Releaseproces iStandaarden** bestaat uit de volgende stappen: 
 
-![visuele weergaven van het releaseproces istandaarden in een flow](Releaseproces-iStandaarden.png)
+Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.
 
-De inrichting van GitHub volgt dit proces en geeft antwoord op vragen als:
+Het **RELEASEPROCES** is het proces dat tot leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
+
+Het Releaseproces iStandaarden bestaat uit de volgende stappen: 
+
+![visuele weergaven van het Releaseproces iStandaarden in een flow](Releaseproces-iStandaarden.png)
+
+In dit proces vormen *wijzigingsverzoeken (of RFC's)* de basis om tot een nieuwe release te komen. Achteraf, na de totstandkoming van een release, kunnen er *bevindingen* gemeld worden op die release die directe oplossing vereisen. Voor de ontwikkeling van het Netwerkmodel iWlz worden er ook *Request for Comments (RFC)* gebruikt wanneer het onderdelen betreft die niet over informatie inhoud gaat <sup>2</sup>.
+
+Het **DOEL** om GitHub in te zetten in het Releaseproces in issue beheer is om transparantie te geven in enerzijds de inhoud van een Release, welke wijzigingsverzoeken liggen er aan ten grondslag en welke bevindingen zijn erop actueel en anderzijds ondersteuning te geven in de inhoud voor de totstandkoming van een nieuwe release tijdens het Releaseproces. 
+
+De inrichting van GitHub volgt het proces en geeft antwoord op vragen als:
 - welke issues zijn er nieuw? 
 - welke issues worden potentieel in een release ondergebracht en welke versie? 
 - welke issues worden in een (welke) adviesgroep besproken? 
 - welke issues zijn gereed en worden ingebracht voor de nieuwe release?
 - wat is de status van een issue met betrekking tot de verwerking in een publicatie (en in het netwerkmodel ook implementatie)?
-- welke issues zaten in welke release? 
+- welke issues zaten in welke release?
 
-# Definitie van een release:
-
-> [!NOTE]
-> **Een RELEASE is: 'Een nieuwe versie van een informatiestandaard die wordt uitgebracht en geïmplementeerd in het betreffende domein<sup>1</sup>.**
-
-Het releaseproces is het proces dat tot leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
-In dit hoofdstuk de beschrijving van dat proces.
+En na een release is in GitHub na te gaan welke issues opgepakt zijn in die release. 
 
 
-*N.B. Binnen het netwerkmodel iWlz is een release gesplitst per register. Doordat een register los geïmplementeerd en gewijzigd kan worden.* 
+## Inhoudsopgave Wiki
 
-
-
-# Inhoudsopgave Wiki
+Deze wiki behandeld de volgende onderwerpen.
 
 01. Issue typen
 02. Issue behandeling en overlegvormen (Releaseproces) 
@@ -38,5 +38,6 @@ In dit hoofdstuk de beschrijving van dat proces.
 04. Projectoverzicht
 
 ##
-<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces
+*<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces.* 
+*<sup>2</sup> Voor meer informatie over de issue-typen zie: @@*
 
