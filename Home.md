@@ -24,18 +24,21 @@ De inrichting van GitHub volgt het proces en geeft antwoord op vragen als:
 - welke issues zijn gereed en worden ingebracht voor de nieuwe release?
 - wat is de status van een issue met betrekking tot de verwerking in een publicatie (en in het netwerkmodel ook implementatie)?
 - welke issues zaten in welke release?
+- En na een release is in GitHub na te gaan welke issues opgepakt zijn in die release. 
 
-En na een release is in GitHub na te gaan welke issues opgepakt zijn in die release. 
+### Herkenbaarheid inzet GitHub
+
+> [!TIP]
+> Met een tip wordt aangegeven hoe iets herkenbaar en gebruikt is in GitHub
 
 
 ## Inhoudsopgave Wiki
 
 Deze wiki behandeld de volgende onderwerpen.
 
-01. Issue typen
-02. Issue behandeling en overlegvormen (Releaseproces) 
-03. GitHub
-04. Projectoverzicht
+1. Issue typen
+2. Issue behandeling en overlegvormen (Releaseproces) 
+3. Projectoverzicht
 
 ##
 *<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces*  

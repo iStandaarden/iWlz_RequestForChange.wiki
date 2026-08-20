@@ -60,3 +60,136 @@ Is de inhoud van het wijzigingsverzoek volledig en wordt er een oplossingsrichti
 Het kan ook zijn dat er geen relevantie meer is voor het wijzigingsverzoek. Dan krijgt het wijzigingsverzoek de status Vervallen.
 
 Afhankelijk van welke release (zie milestones) het wijzigingsverzoek met status Gereed valt, krijgt het wijzigingsverzoek de status **Verwerkt** wanneer de inhoud is verwerkt in de producten van het informatiemodel en vervolgens de status **Geïmplementeerd** wanneer de release uiteindelijk in gebruik is genomen. 
+
+
+```mermaid
+---
+config:
+    theme: default
+    look: neo
+---
+stateDiagram
+direction LR
+    [*] --> backlog:01
+
+    state "Backlog" as backlog
+    state grpchoice <<choice>>
+    note left of grpchoice : Bevinding of ander type?
+
+    bevinding: Bevindingen worden direct opgelost
+
+    backlog --> grpchoice : 02
+    grpchoice --> bevinding : 03b - Bevinding
+    grpchoice --> backlog: 03c - geen prio
+
+    state "Advies: Referentiegroep / Werkgroep / TAO" as adviesgrp {
+        state "Kandidaat" as kandidaat
+        state "Bespreken" as bespreken
+        state "Uitwerken" as uitwerken
+        state "Gereed" as gereed
+        state "Vervallen" as vervallen
+        
+        state refgrp <<choice>>
+        note left of refgrp : Bespreking in adviesgroep
+
+        kandidaat --> refgrp 
+        uitwerken --> bespreken
+        bespreken --> refgrp
+
+        refgrp --> gereed : 04a
+        refgrp --> uitwerken : 04b
+        refgrp --> vervallen : 04c
+
+        vervallen --> [*] : afgesloten
+    }
+
+    state besluit <<choice>> 
+    note left of besluit : Besluit of issue in voorgestelde Publicatie (Milestone) kan worden opgenomen
+        grpchoice --> kandidaat : 03a - RFC
+        refgrp --> backlog : 04d
+        gereed --> besluit
+        besluit --> backlog : 05b
+
+    state "Akkoord" as akkoord
+    state "☑️ Gepubliceerd   ." as gepubliceerd
+    state "Besluit: Stuurgroep / Koplopersoverleg" as besluitgrp {
+        besluit --> akkoord : 05a
+        akkoord --> inplannen : 06b
+
+        inplannen: Inplannen
+        inplannen: - Implementatiemoment
+        inplannen: - Implementatiedatum
+    }
+
+    bevinding --> gepubliceerd
+    akkoord --> gepubliceerd : 06a
+    gepubliceerd --> [*] : afgesloten
+    
+    %% kleuren
+    classDef dash_lightgreen stroke-width:4px,stroke-dasharray:5,fill:#C8E6C9,stroke:#00C853;
+    classDef grey fill:#D3D3D3,stroke:#333
+    classDef red fill:#FF4500,stroke:#333
+    classDef green fill:#3CB371,stroke:#333
+    classDef purple fill:#E1BEE7,stroke:#333
+    classDef blue fill:#BBDEFB,stroke:#333
+    
+    class bevinding dash_lightgreen
+    class backlog grey
+    class kandidaat grey
+    class uitwerken grey
+    class bespreken grey
+    class vervallen red
+    class gereed blue
+    class akkoord green
+    class gepubliceerd purple
+    class inplannen grey   
+```
+```mermaid
+
+```mermaid
+---
+config:
+  theme: neutral
+  look: classic
+  layout: dagre
+---
+stateDiagram
+  direction LR
+  state issue_type <<choice>>
+  state RFCInhoud {
+    direction TB
+    state rfc_type <<choice>>
+    rfc_type --> Referentiegroep
+    rfc_type --> Werkgroep
+    rfc_type --> TEG
+    state rfc_decision <<choice>>
+    Referentiegroep --> rfc_decision
+    Werkgroep --> rfc_decision
+    TEG --> rfc_decision
+    rfc_decision --> Doorvoeren
+    rfc_decision --> Vervallen
+    rfc_type
+    Referentiegroep
+    Werkgroep
+    TEG
+    rfc_decision
+    Doorvoeren
+  }
+  [*] --> Backlog
+  Backlog --> issue_type
+  issue_type --> Wijzigingsverzoek
+  issue_type --> Bevinding
+  Wijzigingsverzoek --> rfc_type
+  Bevinding --> rfc_decision
+  
+  Doorvoeren --> [*]
+  Vervallen --> [*]
+  Doorvoeren:Doorvoeren iWlz
+  RFCInhoud:Status verloop RFC Inhoud
+  style Referentiegroep fill:#2962FF
+  style Werkgroep fill:#FFD600
+  style TEG fill:#FF6D00
+  style Doorvoeren fill:#FFCDD2
+  style Wijzigingsverzoek fill:#00C853
+  style Bevinding,Vervallen fill:#D50000,color:#FFFFFF
+```
