@@ -144,7 +144,7 @@ direction LR
     class gepubliceerd purple
     class inplannen grey   
 ```
-```mermaid
+
 
 ```mermaid
 ---
