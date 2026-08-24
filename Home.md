@@ -44,5 +44,5 @@ Deze wiki behandeld de volgende onderwerpen.
 *<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces*  
 *<sup>2</sup> Voor meer informatie over de issue-typen zie: @@*
 
-[^1] footnote 1
+[^1]: footnote 1
 
