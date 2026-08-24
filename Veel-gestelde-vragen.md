@@ -33,7 +33,7 @@ Een account aanmelden gaat via: [GitHub Sign-up](https://github.com/signup?ref_c
 
 Een Milestone wordt gebruikt voor het aanduiden van een Release.
 
-zie [Milestone](04.-GitHub-specifieke-inzet.md)
+zie [Milestone](./04.-GitHub-specifieke-inzet.md)
 
 </details>
 
