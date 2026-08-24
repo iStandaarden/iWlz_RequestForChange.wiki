@@ -5,7 +5,7 @@ De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*
 ## Doel inzet GitHub 
 
 
-Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.
+Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.[^1]
 
 Het **RELEASEPROCES** is het proces dat tot leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
 
@@ -43,4 +43,6 @@ Deze wiki behandeld de volgende onderwerpen.
 ##
 *<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces*  
 *<sup>2</sup> Voor meer informatie over de issue-typen zie: @@*
+
+[^1] footnote 1
 
