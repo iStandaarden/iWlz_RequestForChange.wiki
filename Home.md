@@ -5,7 +5,7 @@ De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*
 ## Doel inzet GitHub 
 
 
-Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.[^1]
+Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.
 
 Het **RELEASEPROCES** is het proces dat tot leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
 
@@ -32,17 +32,17 @@ De inrichting van GitHub volgt het proces en geeft antwoord op vragen als:
 > Met een tip wordt aangegeven hoe iets herkenbaar en gebruikt is in GitHub
 
 
-## Inhoudsopgave Wiki
+## Onderwerpen Wiki
 
 Deze wiki behandeld de volgende onderwerpen.
 
 1. Issue typen
 2. Issue behandeling en overlegvormen (Releaseproces) 
-3. Projectoverzicht
+3. Inzet GitHub
+4. Projectoverzicht
 
 ##
 *<sup>1</sup> Bron: https://www.istandaarden.nl/over-istandaarden/releasebeheer-istandaarden/releaseproces*  
-*<sup>2</sup> Voor meer informatie over de issue-typen zie: @@*
+*<sup>2</sup> Voor meer informatie over de issue-typen zie: [Issue typen](./01.-Issue-typen)*
 
-[^1]: footnote 1
 
