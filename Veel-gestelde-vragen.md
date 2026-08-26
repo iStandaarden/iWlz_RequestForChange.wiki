@@ -59,7 +59,7 @@ Je kan op verschillende wijze zoeken naar een issue.
 > [!TIP]
 > Ga naar het overzicht met alle issues: [All issues](https://github.com/iStandaarden/iWlz_RequestForChange/issues)
 
-Het overzicht geeft je de mogelijkheid om te zoeken op: 
+Het overzicht geeft je de mogelijkheid om te zoeken met: 
 - Zoeken met standaard filters:
   
   ![zoeken op standaard filters](./img/faq-zoeken-1.png)
