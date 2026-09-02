@@ -7,7 +7,7 @@ De werkwijze is gelijk voor issues in het *Estafettemodel* en het *Netwerkmodel*
 
 Een **RELEASE** is een (nieuwe) versie van een informatiestandaard die wordt of is uitgebracht en wordt of is geïmplementeerd in het betreffende domein<sup>1</sup>.
 
-Het **RELEASEPROCES** is het proces dat tot leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
+Het **RELEASEPROCES** is het proces dat leidt tot een release. Onderdeel daarvan is het proces voor afhandelen van wijzigingsverzoeken en bevindingen.
 
 Het Releaseproces iStandaarden bestaat uit de volgende fasen: 
 
