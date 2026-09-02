@@ -36,9 +36,9 @@ De inrichting van GitHub volgt het proces en geeft antwoord op vragen als:
 
 ## Onderwerpen Wiki
 
-Deze wiki behandeld de volgende onderwerpen.
+Deze wiki behandelt de volgende onderwerpen.
 
-1. Issue typen - welke issue soorten zijn gebruiken we? 
+1. Issue typen - welke issue soorten gebruiken we? 
 2. Issue behandeling en overlegvormen (Releaseproces) - Hoe worden de issues behandeld en hoe worden ze verdeeld over de overleggen?
 3. Inzet GitHub - Wat zijn de specifieke GitHub functionaliteiten
 4. Projectoverzicht - Hoe lees en gebruik ik het Issue projectoverzicht.
